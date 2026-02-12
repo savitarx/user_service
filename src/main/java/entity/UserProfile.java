@@ -9,7 +9,7 @@ import lombok.Setter;
 import java.time.LocalDateTime;
 
 @Entity
-@Table(name="user_profile")
+@Table(name="user_profiles")
 @Setter
 @Getter
 @AllArgsConstructor
@@ -20,20 +20,15 @@ public class UserProfile {
     private Long id;
 
     @Column(nullable=false,unique=true)
-    private long userId;
+    private Long userId;
 
     @Column(nullable=false)
-    private String name;
+    private String displayName;
 
-    @Column(nullable=false)
+    @Column(nullable=false,length = 250)
     private String bio;
 
-    @Column(nullable=false)
     private String profilePicUrl;
-
-    @Column(nullable=false)
     private LocalDateTime lastSeen;
-
-    @Column(nullable=false)
     private String status;
 }
