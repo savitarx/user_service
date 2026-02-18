@@ -1,11 +1,11 @@
-package controller;
+package com.example.userservice.controller;
 
-import dto.CreateProfileRequest;
-import dto.UpdateProfileRequest;
-import entity.UserProfile;
+import com.example.userservice.dto.CreateProfileRequest;
+import com.example.userservice.dto.UpdateProfileRequest;
+import com.example.userservice.entity.UserProfile;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
-import service.ProfileService;
+import com.example.userservice.service.ProfileService;
 
 @RestController
 @RequestMapping("/api/profile")

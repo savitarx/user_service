@@ -1,6 +1,6 @@
-package service;
+package com.example.userservice.service;
 
-import entity.Contact;
+import com.example.userservice.entity.Contact;
 import java.util.List;
 
 public interface ContactService {

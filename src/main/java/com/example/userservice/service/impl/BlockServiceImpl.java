@@ -1,10 +1,11 @@
-package service.impl;
+package com.example.userservice.service.impl;
 
-import entity.BlockedUser;
+import com.example.userservice.entity.BlockedUser;
+import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import repository.BlockedUserRepository;
-import service.BlockService;
+import com.example.userservice.repository.BlockedUserRepository;
+import com.example.userservice.service.BlockService;
 
 import java.time.LocalDateTime;
 import java.util.List;
@@ -30,6 +31,7 @@ public class BlockServiceImpl implements BlockService {
     }
 
     @Override
+    @Transactional
     public void unblockUser(Long userId, Long blockedUserId) {
         repository.deleteByUserIdAndBlockedUserId(userId, blockedUserId);
     }

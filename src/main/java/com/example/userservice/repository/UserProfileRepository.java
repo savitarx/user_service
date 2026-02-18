@@ -1,6 +1,6 @@
-package repository;
+package com.example.userservice.repository;
 
-import entity.UserProfile;
+import com.example.userservice.entity.UserProfile;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

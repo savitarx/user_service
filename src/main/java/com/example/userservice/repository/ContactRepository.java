@@ -1,6 +1,6 @@
-package repository;
+package com.example.userservice.repository;
 
-import entity.Contact;
+import com.example.userservice.entity.Contact;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

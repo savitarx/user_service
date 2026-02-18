@@ -1,9 +1,9 @@
-package controller;
+package com.example.userservice.controller;
 
-import entity.BlockedUser;
+import com.example.userservice.entity.BlockedUser;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
-import service.BlockService;
+import com.example.userservice.service.BlockService;
 
 import java.util.List;
 

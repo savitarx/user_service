@@ -1,9 +1,9 @@
-package controller;
+package com.example.userservice.controller;
 
-import entity.Contact;
+import com.example.userservice.entity.Contact;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
-import service.ContactService;
+import com.example.userservice.service.ContactService;
 
 import java.util.List;
 

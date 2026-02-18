@@ -1,13 +1,13 @@
-package service.impl;
+package com.example.userservice.service.impl;
 
-import dto.CreateProfileRequest;
-import dto.UpdateProfileRequest;
-import entity.UserProfile;
-import exception.ResourceNotFoundException;
+import com.example.userservice.dto.CreateProfileRequest;
+import com.example.userservice.dto.UpdateProfileRequest;
+import com.example.userservice.entity.UserProfile;
+import com.example.userservice.exception.ResourceNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import repository.UserProfileRepository;
-import service.ProfileService;
+import com.example.userservice.repository.UserProfileRepository;
+import com.example.userservice.service.ProfileService;
 
 import java.time.LocalDateTime;
 

@@ -1,10 +1,11 @@
-package service.impl;
+package com.example.userservice.service.impl;
 
-import entity.Contact;
+import com.example.userservice.entity.Contact;
+import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import repository.ContactRepository;
-import service.ContactService;
+import com.example.userservice.repository.ContactRepository;
+import com.example.userservice.service.ContactService;
 
 import java.time.LocalDateTime;
 import java.util.List;
@@ -35,6 +36,7 @@ public class ContactServiceImpl implements ContactService {
     }
 
     @Override
+    @Transactional
     public void removeContact(Long userId, Long contactUserId) {
         repository.deleteByUserIdAndContactUserId(userId, contactUserId);
     }

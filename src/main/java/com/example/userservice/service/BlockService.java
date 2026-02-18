@@ -1,6 +1,6 @@
-package service;
+package com.example.userservice.service;
 
-import entity.BlockedUser;
+import com.example.userservice.entity.BlockedUser;
 import java.util.List;
 
 public interface BlockService {
